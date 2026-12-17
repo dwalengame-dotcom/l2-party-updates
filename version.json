@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
-  "url": "",
-  "notes": "Первый релиз L2 Party Control"
+  "version": "1.0.2",
+  "url": "https://github.com/dwalengame-dotcom/l2-party-updates/releases/download/v1.0.2/L2PartyBot.exe",
+  "notes": "Добавлена команда /id, поддержка restricted-участников, таймер точки 10 минут и фикс базы сессий"
 }
